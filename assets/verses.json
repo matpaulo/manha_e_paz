@@ -1,0 +1,477 @@
+[
+  {
+    "id": "sl-118-24",
+    "reference": "Salmos 118:24",
+    "text": "Este é o dia em que o SENHOR agiu; alegremos e enchamos de alegria nele.",
+    "reflection": "O dia de hoje também pode ser recebido como presente. Que alegria cabe nele?",
+    "reflection_extended": "",
+    "periods": [
+      "manha"
+    ],
+    "themes": [
+      "gratidao"
+    ],
+    "day_of_year": 1
+  },
+  {
+    "id": "lm-3-23",
+    "reference": "Lamentações 3:23",
+    "text": "Elas são novas a cada manhã; grande é a tua fidelidade.",
+    "reflection": "Cada manhã é uma chance de recomeçar. O que ficou ontem não precisa definir hoje.",
+    "reflection_extended": "",
+    "periods": [
+      "manha"
+    ],
+    "themes": [
+      "esperanca",
+      "fe"
+    ],
+    "day_of_year": 2
+  },
+  {
+    "id": "sl-5-3",
+    "reference": "Salmos 5:3",
+    "text": "SENHOR, pela manhã ouvirás minha voz; pela manhã apresentarei meu clamor a ti, e ficarei esperando.",
+    "reflection": "Antes da pressa, vale um momento de conversa. Entregue o dia e espere com calma.",
+    "reflection_extended": "",
+    "periods": [
+      "manha"
+    ],
+    "themes": [
+      "fe"
+    ],
+    "day_of_year": 3
+  },
+  {
+    "id": "sl-143-8",
+    "reference": "Salmos 143:8",
+    "text": "De madrugada faze com que eu ouça tua bondade, porque em ti confio; faze-me saber o caminho que devo seguir, porque a ti levanto minha alma.",
+    "reflection": "Quando o caminho não está claro, dá para pedir direção um passo de cada vez.",
+    "reflection_extended": "",
+    "periods": [
+      "manha",
+      "madrugada"
+    ],
+    "themes": [
+      "fe",
+      "sabedoria"
+    ],
+    "day_of_year": 4
+  },
+  {
+    "id": "prv-3-5",
+    "reference": "Provérbios 3:5",
+    "text": "Confia no SENHOR com todo o teu coração; e não te apoies em teu próprio entendimento.",
+    "reflection": "Nem tudo precisa ser entendido para ser confiado. Onde você pode soltar o controle?",
+    "reflection_extended": "",
+    "periods": [
+      "manha",
+      "tarde"
+    ],
+    "themes": [
+      "fe",
+      "sabedoria"
+    ],
+    "day_of_year": 5
+  },
+  {
+    "id": "prv-16-3",
+    "reference": "Provérbios 16:3",
+    "text": "Confia tuas obras ao SENHOR, e teus pensamentos serão firmados.",
+    "reflection": "Comece o trabalho entregando-o a Deus. Isso traz firmeza para os pensamentos.",
+    "reflection_extended": "",
+    "periods": [
+      "manha",
+      "tarde"
+    ],
+    "themes": [
+      "sabedoria",
+      "fe"
+    ],
+    "day_of_year": 6
+  },
+  {
+    "id": "js-1-9",
+    "reference": "Josué 1:9",
+    "text": "Olha que te mando que te esforces e sejas valente: não temas nem desmaies, porque o SENHOR teu Deus será contigo onde quer que fores.",
+    "reflection": "Coragem não é ausência de medo. É seguir sabendo que você não vai só.",
+    "reflection_extended": "",
+    "periods": [
+      "manha",
+      "tarde"
+    ],
+    "themes": [
+      "forca",
+      "protecao"
+    ],
+    "day_of_year": 7
+  },
+  {
+    "id": "is-40-31",
+    "reference": "Isaías 40:31",
+    "text": "Mas os que confiam no SENHOR renovarão as forças, subirão com asas como águias; correrão, e não se cansarão; caminharão, e não se fatigarão.",
+    "reflection": "Esperar com confiança também renova. Respire antes de continuar.",
+    "reflection_extended": "",
+    "periods": [
+      "manha",
+      "tarde"
+    ],
+    "themes": [
+      "forca",
+      "esperanca"
+    ],
+    "day_of_year": 8
+  },
+  {
+    "id": "fp-4-13",
+    "reference": "Filipenses 4:13",
+    "text": "Posso todas as coisas em Cristo que me fortalece.",
+    "reflection": "A força para atravessar o que vier hoje não depende só de você.",
+    "reflection_extended": "",
+    "periods": [
+      "manha",
+      "tarde"
+    ],
+    "themes": [
+      "forca"
+    ],
+    "day_of_year": 9
+  },
+  {
+    "id": "mt-6-34",
+    "reference": "Mateus 6:34",
+    "text": "Não andeis, pois, ansiosos pelo dia de amanhã, porque o amanhã cuidará de si mesmo. Basta a cada dia o seu mal.",
+    "reflection": "O amanhã pode esperar a vez dele. Cuide do que está diante de você agora.",
+    "reflection_extended": "",
+    "periods": [
+      "tarde",
+      "noite"
+    ],
+    "themes": [
+      "ansiedade",
+      "paz"
+    ],
+    "day_of_year": 10
+  },
+  {
+    "id": "mt-11-28",
+    "reference": "Mateus 11:28",
+    "text": "Vinde a mim todos vós que estais cansados e sobrecarregados, e eu vos farei descansar.",
+    "reflection": "Cansaço não é fracasso. Há um convite para descansar sem precisar provar nada.",
+    "reflection_extended": "",
+    "periods": [
+      "tarde",
+      "noite"
+    ],
+    "themes": [
+      "descanso",
+      "ansiedade"
+    ],
+    "day_of_year": 11
+  },
+  {
+    "id": "jo-16-33",
+    "reference": "João 16:33",
+    "text": "Estas coisas tenho vos dito para que tenhais paz em mim; no mundo tereis aflição; mas tende bom ânimo; eu venci o mundo.",
+    "reflection": "Dias difíceis existem, mas não têm a última palavra.",
+    "reflection_extended": "",
+    "periods": [
+      "tarde",
+      "noite"
+    ],
+    "themes": [
+      "paz",
+      "esperanca"
+    ],
+    "day_of_year": 12
+  },
+  {
+    "id": "sl-4-8",
+    "reference": "Salmos 4:8",
+    "text": "Eu deitarei, e dormirei em paz; porque só tu, SENHOR, me fazes descansar seguro.",
+    "reflection": "Encerre o dia sem carregar tudo. Você pode descansar em segurança.",
+    "reflection_extended": "",
+    "periods": [
+      "noite",
+      "madrugada"
+    ],
+    "themes": [
+      "descanso",
+      "paz",
+      "protecao"
+    ],
+    "day_of_year": 13
+  },
+  {
+    "id": "sl-23-1",
+    "reference": "Salmos 23:1",
+    "text": "O SENHOR é meu pastor, nada me faltará.",
+    "reflection": "Quem é cuidado não precisa viver com medo da falta.",
+    "reflection_extended": "",
+    "periods": [
+      "manha",
+      "noite"
+    ],
+    "themes": [
+      "paz",
+      "protecao"
+    ],
+    "day_of_year": 14
+  },
+  {
+    "id": "sl-91-1",
+    "reference": "Salmos 91:1",
+    "text": "Aquele que mora no esconderijo do Altíssimo, à sombra do Todo-Poderoso habitará.",
+    "reflection": "Há um abrigo para quando o mundo parece grande demais.",
+    "reflection_extended": "",
+    "periods": [
+      "noite",
+      "madrugada"
+    ],
+    "themes": [
+      "protecao",
+      "paz"
+    ],
+    "day_of_year": 15
+  },
+  {
+    "id": "sl-121-3",
+    "reference": "Salmos 121:3",
+    "text": "Ele não deixará o teu pé se abalar, nem cochilará o teu guardião.",
+    "reflection": "Você pode dormir: não precisa ficar de guarda a noite toda.",
+    "reflection_extended": "",
+    "periods": [
+      "noite",
+      "madrugada"
+    ],
+    "themes": [
+      "protecao",
+      "descanso"
+    ],
+    "day_of_year": 16
+  },
+  {
+    "id": "sl-46-1",
+    "reference": "Salmos 46:1",
+    "text": "Deus é nosso refúgio e força; socorro oportuno nas angústias.",
+    "reflection": "Na angústia, o socorro não está longe. Peça ajuda sem vergonha.",
+    "reflection_extended": "",
+    "periods": [
+      "tarde",
+      "madrugada"
+    ],
+    "themes": [
+      "forca",
+      "protecao",
+      "ansiedade"
+    ],
+    "day_of_year": 17
+  },
+  {
+    "id": "mt-5-4",
+    "reference": "Mateus 5:4",
+    "text": "Benditos são os que choram, porque eles serão consolados.",
+    "reflection": "Chorar tem lugar. A dor não precisa ser escondida para receber consolo.",
+    "reflection_extended": "",
+    "periods": [
+      "tarde",
+      "noite",
+      "madrugada"
+    ],
+    "themes": [
+      "luto"
+    ],
+    "day_of_year": 18
+  },
+  {
+    "id": "1ts-5-18",
+    "reference": "1 Tessalonicenses 5:18",
+    "text": "Agradecei em tudo, pois essa é a vontade de Deus em Cristo Jesus para vós mesmos.",
+    "reflection": "Mesmo em um dia comum há algo a agradecer. Tente nomear uma coisa.",
+    "reflection_extended": "",
+    "periods": [
+      "manha",
+      "tarde",
+      "noite"
+    ],
+    "themes": [
+      "gratidao"
+    ],
+    "day_of_year": 19
+  },
+  {
+    "id": "sl-107-1",
+    "reference": "Salmos 107:1",
+    "text": "Agradecei ao SENHOR, porque ele é bom; porque sua bondade dura para sempre.",
+    "reflection": "A bondade que dura merece ser lembrada. O que você recebeu de bom?",
+    "reflection_extended": "",
+    "periods": [
+      "manha",
+      "tarde",
+      "noite"
+    ],
+    "themes": [
+      "gratidao",
+      "fe"
+    ],
+    "day_of_year": 20
+  },
+  {
+    "id": "rm-15-13",
+    "reference": "Romanos 15:13",
+    "text": "O Deus da esperança vos encha de toda alegria e paz na fé, para que abundeis em esperança no poder do Espírito Santo.",
+    "reflection": "Esperança também se recebe. Peça por ela quando a sua estiver curta.",
+    "reflection_extended": "",
+    "periods": [
+      "manha",
+      "tarde"
+    ],
+    "themes": [
+      "esperanca",
+      "paz"
+    ],
+    "day_of_year": 21
+  },
+  {
+    "id": "hb-11-1",
+    "reference": "Hebreus 11:1",
+    "text": "Ora, a fé é a certeza das coisas que se esperam, e a prova das coisas que não se veem.",
+    "reflection": "A fé se apoia no que ainda não está à vista.",
+    "reflection_extended": "",
+    "periods": [
+      "tarde"
+    ],
+    "themes": [
+      "fe"
+    ],
+    "day_of_year": 22
+  },
+  {
+    "id": "is-41-10",
+    "reference": "Isaías 41:10",
+    "text": "Não temas, porque eu estou contigo; não te assombres, porque eu sou teu Deus. Eu te fortaleço, te ajudo, e te sustento com a minha mão direita de justiça.",
+    "reflection": "O medo fala alto, mas você não está só para enfrentá-lo.",
+    "reflection_extended": "",
+    "periods": [
+      "tarde",
+      "noite",
+      "madrugada"
+    ],
+    "themes": [
+      "forca",
+      "ansiedade",
+      "protecao"
+    ],
+    "day_of_year": 23
+  },
+  {
+    "id": "sl-56-3",
+    "reference": "Salmos 56:3",
+    "text": "No dia em que eu tiver medo, eu confiarei em ti.",
+    "reflection": "Sentir medo não anula a confiança. É justamente aí que ela é exercida.",
+    "reflection_extended": "",
+    "periods": [
+      "noite",
+      "madrugada"
+    ],
+    "themes": [
+      "ansiedade",
+      "fe"
+    ],
+    "day_of_year": 24
+  },
+  {
+    "id": "tg-1-5",
+    "reference": "Tiago 1:5",
+    "text": "Se algum de vós tem falta de sabedoria, peça a Deus, que concede generosamente a todos sem repreender, e lhe será dada.",
+    "reflection": "Perguntar não é fraqueza. Leve a Deus a decisão que está pesando.",
+    "reflection_extended": "",
+    "periods": [
+      "manha",
+      "tarde"
+    ],
+    "themes": [
+      "sabedoria"
+    ],
+    "day_of_year": 25
+  },
+  {
+    "id": "sl-63-6",
+    "reference": "Salmos 63:6",
+    "text": "Quando eu me lembrar de ti em minha cama; nas vigílias da noite meus pensamentos estarão em ti.",
+    "reflection": "Se o sono não vem, os pensamentos podem encontrar um lugar tranquilo.",
+    "reflection_extended": "",
+    "periods": [
+      "noite",
+      "madrugada"
+    ],
+    "themes": [
+      "fe",
+      "paz"
+    ],
+    "day_of_year": 26
+  },
+  {
+    "id": "sl-30-5",
+    "reference": "Salmos 30:5",
+    "text": "Porque sua ira dura por um momento; mas seu favor dura por toda a vida; o choro fica pela noite, mas a alegria vem pela manhã.",
+    "reflection": "A noite pode ser longa, mas não é para sempre.",
+    "reflection_extended": "",
+    "periods": [
+      "noite",
+      "madrugada"
+    ],
+    "themes": [
+      "esperanca",
+      "luto"
+    ],
+    "day_of_year": 27
+  },
+  {
+    "id": "jr-29-11",
+    "reference": "Jeremias 29:11",
+    "text": "Porque eu sei os pensamentos que penso quanto a vós, diz o SENHOR, pensamentos de paz, e não de mal, para vos dar um futuro com esperança.",
+    "reflection": "Dito a um povo no exílio, este versículo lembra que a espera pode ter futuro.",
+    "reflection_extended": "",
+    "periods": [
+      "manha",
+      "noite"
+    ],
+    "themes": [
+      "esperanca"
+    ],
+    "day_of_year": 28
+  },
+  {
+    "id": "prv-3-24",
+    "reference": "Provérbios 3:24",
+    "text": "Quando te deitares, não terás medo; tu deitarás, e teu sono será suave.",
+    "reflection": "Que esta noite seja de sono leve e coração sem sobressaltos.",
+    "reflection_extended": "",
+    "periods": [
+      "noite",
+      "madrugada"
+    ],
+    "themes": [
+      "descanso",
+      "paz"
+    ],
+    "day_of_year": 29
+  },
+  {
+    "id": "rm-8-28",
+    "reference": "Romanos 8:28",
+    "text": "E sabemos que todas as coisas juntamente contribuem para o bem daqueles que amam a Deus, dos que são chamados segundo o seu propósito.",
+    "reflection": "Nem tudo é bom, mas Deus pode trabalhar mesmo no que hoje não faz sentido.",
+    "reflection_extended": "",
+    "periods": [
+      "tarde",
+      "noite"
+    ],
+    "themes": [
+      "fe",
+      "esperanca"
+    ],
+    "day_of_year": 30
+  }
+]

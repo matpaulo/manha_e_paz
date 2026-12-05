@@ -1,0 +1,417 @@
+[
+  {
+    "key": "Sl.118.24",
+    "id": "sl-118-24",
+    "reference": "Salmos 118:24",
+    "periods": [
+      "manha"
+    ],
+    "themes": [
+      "gratidao"
+    ],
+    "reflection": "O dia de hoje também pode ser recebido como presente. Que alegria cabe nele?"
+  },
+  {
+    "key": "Lm.3.23",
+    "id": "lm-3-23",
+    "reference": "Lamentações 3:23",
+    "periods": [
+      "manha"
+    ],
+    "themes": [
+      "esperanca",
+      "fe"
+    ],
+    "reflection": "Cada manhã é uma chance de recomeçar. O que ficou ontem não precisa definir hoje."
+  },
+  {
+    "key": "Sl.5.3",
+    "id": "sl-5-3",
+    "reference": "Salmos 5:3",
+    "periods": [
+      "manha"
+    ],
+    "themes": [
+      "fe"
+    ],
+    "reflection": "Antes da pressa, vale um momento de conversa. Entregue o dia e espere com calma."
+  },
+  {
+    "key": "Sl.143.8",
+    "id": "sl-143-8",
+    "reference": "Salmos 143:8",
+    "periods": [
+      "manha",
+      "madrugada"
+    ],
+    "themes": [
+      "fe",
+      "sabedoria"
+    ],
+    "reflection": "Quando o caminho não está claro, dá para pedir direção um passo de cada vez."
+  },
+  {
+    "key": "Prv.3.5",
+    "id": "prv-3-5",
+    "reference": "Provérbios 3:5",
+    "periods": [
+      "manha",
+      "tarde"
+    ],
+    "themes": [
+      "fe",
+      "sabedoria"
+    ],
+    "reflection": "Nem tudo precisa ser entendido para ser confiado. Onde você pode soltar o controle?"
+  },
+  {
+    "key": "Prv.16.3",
+    "id": "prv-16-3",
+    "reference": "Provérbios 16:3",
+    "periods": [
+      "manha",
+      "tarde"
+    ],
+    "themes": [
+      "sabedoria",
+      "fe"
+    ],
+    "reflection": "Comece o trabalho entregando-o a Deus. Isso traz firmeza para os pensamentos."
+  },
+  {
+    "key": "Js.1.9",
+    "id": "js-1-9",
+    "reference": "Josué 1:9",
+    "periods": [
+      "manha",
+      "tarde"
+    ],
+    "themes": [
+      "forca",
+      "protecao"
+    ],
+    "reflection": "Coragem não é ausência de medo. É seguir sabendo que você não vai só."
+  },
+  {
+    "key": "Is.40.31",
+    "id": "is-40-31",
+    "reference": "Isaías 40:31",
+    "periods": [
+      "manha",
+      "tarde"
+    ],
+    "themes": [
+      "forca",
+      "esperanca"
+    ],
+    "reflection": "Esperar com confiança também renova. Respire antes de continuar."
+  },
+  {
+    "key": "Fp.4.13",
+    "id": "fp-4-13",
+    "reference": "Filipenses 4:13",
+    "periods": [
+      "manha",
+      "tarde"
+    ],
+    "themes": [
+      "forca"
+    ],
+    "reflection": "A força para atravessar o que vier hoje não depende só de você."
+  },
+  {
+    "key": "Mt.6.34",
+    "id": "mt-6-34",
+    "reference": "Mateus 6:34",
+    "periods": [
+      "tarde",
+      "noite"
+    ],
+    "themes": [
+      "ansiedade",
+      "paz"
+    ],
+    "reflection": "O amanhã pode esperar a vez dele. Cuide do que está diante de você agora."
+  },
+  {
+    "key": "Mt.11.28",
+    "id": "mt-11-28",
+    "reference": "Mateus 11:28",
+    "periods": [
+      "tarde",
+      "noite"
+    ],
+    "themes": [
+      "descanso",
+      "ansiedade"
+    ],
+    "reflection": "Cansaço não é fracasso. Há um convite para descansar sem precisar provar nada."
+  },
+  {
+    "key": "Jo.16.33",
+    "id": "jo-16-33",
+    "reference": "João 16:33",
+    "periods": [
+      "tarde",
+      "noite"
+    ],
+    "themes": [
+      "paz",
+      "esperanca"
+    ],
+    "reflection": "Dias difíceis existem, mas não têm a última palavra."
+  },
+  {
+    "key": "Sl.4.8",
+    "id": "sl-4-8",
+    "reference": "Salmos 4:8",
+    "periods": [
+      "noite",
+      "madrugada"
+    ],
+    "themes": [
+      "descanso",
+      "paz",
+      "protecao"
+    ],
+    "reflection": "Encerre o dia sem carregar tudo. Você pode descansar em segurança."
+  },
+  {
+    "key": "Sl.23.1",
+    "id": "sl-23-1",
+    "reference": "Salmos 23:1",
+    "periods": [
+      "manha",
+      "noite"
+    ],
+    "themes": [
+      "paz",
+      "protecao"
+    ],
+    "reflection": "Quem é cuidado não precisa viver com medo da falta."
+  },
+  {
+    "key": "Sl.91.1",
+    "id": "sl-91-1",
+    "reference": "Salmos 91:1",
+    "periods": [
+      "noite",
+      "madrugada"
+    ],
+    "themes": [
+      "protecao",
+      "paz"
+    ],
+    "reflection": "Há um abrigo para quando o mundo parece grande demais."
+  },
+  {
+    "key": "Sl.121.3",
+    "id": "sl-121-3",
+    "reference": "Salmos 121:3",
+    "periods": [
+      "noite",
+      "madrugada"
+    ],
+    "themes": [
+      "protecao",
+      "descanso"
+    ],
+    "reflection": "Você pode dormir: não precisa ficar de guarda a noite toda."
+  },
+  {
+    "key": "Sl.46.1",
+    "id": "sl-46-1",
+    "reference": "Salmos 46:1",
+    "periods": [
+      "tarde",
+      "madrugada"
+    ],
+    "themes": [
+      "forca",
+      "protecao",
+      "ansiedade"
+    ],
+    "reflection": "Na angústia, o socorro não está longe. Peça ajuda sem vergonha."
+  },
+  {
+    "key": "Mt.5.4",
+    "id": "mt-5-4",
+    "reference": "Mateus 5:4",
+    "periods": [
+      "tarde",
+      "noite",
+      "madrugada"
+    ],
+    "themes": [
+      "luto"
+    ],
+    "reflection": "Chorar tem lugar. A dor não precisa ser escondida para receber consolo."
+  },
+  {
+    "key": "1Ts.5.18",
+    "id": "1ts-5-18",
+    "reference": "1 Tessalonicenses 5:18",
+    "periods": [
+      "manha",
+      "tarde",
+      "noite"
+    ],
+    "themes": [
+      "gratidao"
+    ],
+    "reflection": "Mesmo em um dia comum há algo a agradecer. Tente nomear uma coisa."
+  },
+  {
+    "key": "Sl.107.1",
+    "id": "sl-107-1",
+    "reference": "Salmos 107:1",
+    "periods": [
+      "manha",
+      "tarde",
+      "noite"
+    ],
+    "themes": [
+      "gratidao",
+      "fe"
+    ],
+    "reflection": "A bondade que dura merece ser lembrada. O que você recebeu de bom?"
+  },
+  {
+    "key": "Rm.15.13",
+    "id": "rm-15-13",
+    "reference": "Romanos 15:13",
+    "periods": [
+      "manha",
+      "tarde"
+    ],
+    "themes": [
+      "esperanca",
+      "paz"
+    ],
+    "reflection": "Esperança também se recebe. Peça por ela quando a sua estiver curta."
+  },
+  {
+    "key": "Hb.11.1",
+    "id": "hb-11-1",
+    "reference": "Hebreus 11:1",
+    "periods": [
+      "tarde"
+    ],
+    "themes": [
+      "fe"
+    ],
+    "reflection": "A fé se apoia no que ainda não está à vista."
+  },
+  {
+    "key": "Is.41.10",
+    "id": "is-41-10",
+    "reference": "Isaías 41:10",
+    "periods": [
+      "tarde",
+      "noite",
+      "madrugada"
+    ],
+    "themes": [
+      "forca",
+      "ansiedade",
+      "protecao"
+    ],
+    "reflection": "O medo fala alto, mas você não está só para enfrentá-lo."
+  },
+  {
+    "key": "Sl.56.3",
+    "id": "sl-56-3",
+    "reference": "Salmos 56:3",
+    "periods": [
+      "noite",
+      "madrugada"
+    ],
+    "themes": [
+      "ansiedade",
+      "fe"
+    ],
+    "reflection": "Sentir medo não anula a confiança. É justamente aí que ela é exercida."
+  },
+  {
+    "key": "Tg.1.5",
+    "id": "tg-1-5",
+    "reference": "Tiago 1:5",
+    "periods": [
+      "manha",
+      "tarde"
+    ],
+    "themes": [
+      "sabedoria"
+    ],
+    "reflection": "Perguntar não é fraqueza. Leve a Deus a decisão que está pesando."
+  },
+  {
+    "key": "Sl.63.6",
+    "id": "sl-63-6",
+    "reference": "Salmos 63:6",
+    "periods": [
+      "noite",
+      "madrugada"
+    ],
+    "themes": [
+      "fe",
+      "paz"
+    ],
+    "reflection": "Se o sono não vem, os pensamentos podem encontrar um lugar tranquilo."
+  },
+  {
+    "key": "Sl.30.5",
+    "id": "sl-30-5",
+    "reference": "Salmos 30:5",
+    "periods": [
+      "noite",
+      "madrugada"
+    ],
+    "themes": [
+      "esperanca",
+      "luto"
+    ],
+    "reflection": "A noite pode ser longa, mas não é para sempre."
+  },
+  {
+    "key": "Jr.29.11",
+    "id": "jr-29-11",
+    "reference": "Jeremias 29:11",
+    "periods": [
+      "manha",
+      "noite"
+    ],
+    "themes": [
+      "esperanca"
+    ],
+    "reflection": "Dito a um povo no exílio, este versículo lembra que a espera pode ter futuro."
+  },
+  {
+    "key": "Prv.3.24",
+    "id": "prv-3-24",
+    "reference": "Provérbios 3:24",
+    "periods": [
+      "noite",
+      "madrugada"
+    ],
+    "themes": [
+      "descanso",
+      "paz"
+    ],
+    "reflection": "Que esta noite seja de sono leve e coração sem sobressaltos."
+  },
+  {
+    "key": "Rm.8.28",
+    "id": "rm-8-28",
+    "reference": "Romanos 8:28",
+    "periods": [
+      "tarde",
+      "noite"
+    ],
+    "themes": [
+      "fe",
+      "esperanca"
+    ],
+    "reflection": "Nem tudo é bom, mas Deus pode trabalhar mesmo no que hoje não faz sentido."
+  }
+]
