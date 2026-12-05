@@ -1,8 +1,13 @@
 import 'dart:async';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
+import 'favorite_button.dart';
+import 'favorites_screen.dart';
+import 'history_screen.dart';
+import 'library.dart';
 import 'period.dart';
+import 'share_screen.dart';
 import 'theme.dart';
 import 'verse.dart';
 import 'verse_selector.dart';
@@ -11,14 +16,14 @@ class HomeScreen extends StatefulWidget {
   const HomeScreen({
     super.key,
     required this.verses,
-    required this.themeMode,
-    required this.onCycleTheme,
+    required this.library,
+    required this.onOpenSettings,
     this.clock = DateTime.now,
   });
 
   final List<Verse> verses;
-  final ThemeMode themeMode;
-  final VoidCallback onCycleTheme;
+  final Library library;
+  final VoidCallback onOpenSettings;
   final DateTime Function() clock;
 
   @override
@@ -33,6 +38,7 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
   void initState() {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
+    _record();
     // Atualiza se o período mudar com o app aberto.
     _timer = Timer.periodic(const Duration(minutes: 1), (_) => _refresh());
   }
@@ -42,7 +48,16 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
     if (state == AppLifecycleState.resumed) _refresh();
   }
 
-  void _refresh() => setState(() => _now = widget.clock());
+  void _refresh() {
+    setState(() => _now = widget.clock());
+    _record();
+  }
+
+  void _record() =>
+      widget.library.record(selectVerse(widget.verses, _now).id, _now);
+
+  void _open(Widget screen) => Navigator.of(context)
+      .push(MaterialPageRoute<void>(builder: (_) => screen));
 
   @override
   void dispose() {
@@ -56,11 +71,6 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
     final brightness = Theme.of(context).brightness;
     final color = textColorFor(brightness);
     final verse = selectVerse(widget.verses, _now);
-    final (icon, label) = switch (widget.themeMode) {
-      ThemeMode.system => (Icons.brightness_auto, 'Tema automático'),
-      ThemeMode.light => (Icons.light_mode, 'Tema claro'),
-      ThemeMode.dark => (Icons.dark_mode, 'Tema escuro'),
-    };
 
     return Scaffold(
       body: AnimatedContainer(
@@ -77,13 +87,30 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
         child: SafeArea(
           child: Column(
             children: [
-              Align(
-                alignment: Alignment.centerRight,
-                child: IconButton(
-                  onPressed: widget.onCycleTheme,
-                  icon: Icon(icon, color: color),
-                  tooltip: label,
-                ),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.end,
+                children: [
+                  IconButton(
+                    key: const Key('open-history'),
+                    onPressed: () => _open(HistoryScreen(
+                        verses: widget.verses, library: widget.library)),
+                    icon: Icon(Icons.history, color: color),
+                    tooltip: 'Histórico',
+                  ),
+                  IconButton(
+                    key: const Key('open-favorites'),
+                    onPressed: () => _open(FavoritesScreen(
+                        verses: widget.verses, library: widget.library)),
+                    icon: Icon(Icons.bookmarks_outlined, color: color),
+                    tooltip: 'Favoritos',
+                  ),
+                  IconButton(
+                    key: const Key('open-settings'),
+                    onPressed: widget.onOpenSettings,
+                    icon: Icon(Icons.settings_outlined, color: color),
+                    tooltip: 'Configurações',
+                  ),
+                ],
               ),
               Expanded(
                 child: Center(
@@ -116,6 +143,30 @@ class _HomeScreenState extends State<HomeScreen> with WidgetsBindingObserver {
                             height: 1.5,
                             fontStyle: FontStyle.italic,
                           ),
+                        ),
+                        const SizedBox(height: 24),
+                        Row(
+                          mainAxisAlignment: MainAxisAlignment.center,
+                          children: [
+                            FavoriteButton(
+                              key: const Key('favorite-today'),
+                              library: widget.library,
+                              verseId: verse.id,
+                              color: color,
+                            ),
+                            const SizedBox(width: 16),
+                            IconButton(
+                              key: const Key('share-today'),
+                              color: color,
+                              icon: const Icon(Icons.share_outlined),
+                              tooltip: 'Compartilhar',
+                              onPressed: () => _open(ShareScreen(
+                                verse: verse,
+                                period: periodOf(_now),
+                                showWatermark: !widget.library.isPremium,
+                              )),
+                            ),
+                          ],
                         ),
                       ],
                     ),

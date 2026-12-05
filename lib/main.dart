@@ -1,44 +1,80 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import 'home_screen.dart';
+import 'library.dart';
+import 'settings_screen.dart';
 import 'theme.dart';
+import 'theme_store.dart';
 import 'verse.dart';
 import 'verse_repository.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  runApp(VerseApp(verses: await loadVerses()));
+  final store = PrefsThemeStore();
+  runApp(VerseApp(
+    verses: await loadVerses(),
+    themeStore: store,
+    library: await Library.load(PrefsListStore()),
+    initialTheme: await store.load(),
+  ));
 }
 
 class VerseApp extends StatefulWidget {
-  const VerseApp({super.key, required this.verses});
+  const VerseApp({
+    super.key,
+    required this.verses,
+    required this.themeStore,
+    required this.library,
+    this.initialTheme = ThemeMode.system,
+  });
 
   final List<Verse> verses;
+  final ThemeStore themeStore;
+  final Library library;
+  final ThemeMode initialTheme;
 
   @override
   State<VerseApp> createState() => _VerseAppState();
 }
 
 class _VerseAppState extends State<VerseApp> {
-  // Ainda não é salvo: a persistência entra junto com as Configurações.
-  ThemeMode _mode = ThemeMode.system;
+  late final _themeMode = ValueNotifier(widget.initialTheme);
 
-  void _cycleTheme() => setState(() {
-        _mode = ThemeMode.values[(_mode.index + 1) % ThemeMode.values.length];
-      });
+  void _setTheme(ThemeMode mode) {
+    _themeMode.value = mode;
+    widget.themeStore.save(mode);
+  }
 
   @override
-  Widget build(BuildContext context) => MaterialApp(
-        title: 'Versículo do Dia',
-        debugShowCheckedModeBanner: false,
-        theme: appTheme(Brightness.light),
-        darkTheme: appTheme(Brightness.dark),
-        themeMode: _mode,
-        themeAnimationDuration: const Duration(milliseconds: 300),
-        home: HomeScreen(
-          verses: widget.verses,
-          themeMode: _mode,
-          onCycleTheme: _cycleTheme,
+  void dispose() {
+    _themeMode.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => ValueListenableBuilder<ThemeMode>(
+        valueListenable: _themeMode,
+        builder: (context, mode, _) => MaterialApp(
+          title: 'Manhã e Paz',
+          debugShowCheckedModeBanner: false,
+          theme: appTheme(Brightness.light),
+          darkTheme: appTheme(Brightness.dark),
+          themeMode: mode,
+          themeAnimationDuration: const Duration(milliseconds: 300),
+          home: Builder(
+            builder: (context) => HomeScreen(
+              verses: widget.verses,
+              library: widget.library,
+              onOpenSettings: () => Navigator.of(context).push(
+                MaterialPageRoute<void>(
+                  builder: (_) => SettingsScreen(
+                    themeMode: _themeMode,
+                    onThemeChanged: _setTheme,
+                  ),
+                ),
+              ),
+            ),
+          ),
         ),
       );
 }
